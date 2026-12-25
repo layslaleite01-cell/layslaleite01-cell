@@ -1,16 +1,13 @@
-## Hi there 👋
+<h1 align="center">Laysla Melissa</h1>
 
-<!--
-**layslaleite01-cell/layslaleite01-cell** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Estudando Engenharia da Computação</h2>
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/d152e5a9-8e90-46b0-8b81-9d10924554d0" width ="300" height="150" >
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mim:
+- Aprendendo Html 
+- Aprendendo Css
+- Aprendendo Git
+
