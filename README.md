@@ -1,7 +1,7 @@
 
 <!-- Banner principal -->
 <div align="center">
-  <img src="URL_DO_BANNER" width="100%">
+  <img src="https://github.com/user-attachments/assets/7009bd50-cbde-4bc7-8f87-1d9305f243d8" width="100%">
 </div>
 
 <h1 align="center">Laysla Melissa</h1>
@@ -29,7 +29,8 @@
 
 </td>
 <td width="30%">
-  <img src="URL_DA_BORBOLETA" width="180">
+<img width="180" height="180" alt="image" src="https://github.com/user-attachments/assets/a85a90d8-904f-4212-be13-cc4e41b9a0ee" />
+
 </td>
 </tr>
 </table>
@@ -48,10 +49,11 @@
 </div>
 
 <!-- Estatísticas -->
+
 ## ⚙ GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=layslaleite01-cell&show_icons=true&bg_color=0D0A0B&title_color=C96A85&text_color=E8C3CB&icon_color=94374B&border_color=650F24">
+  <img src="https://github-stats-extended.vercel.app/api?username=layslaleite01-cell&show_icons=true&bg_color=0D0A0B&title_color=C96A85&text_color=E8C3CB&icon_color=94374B&border_color=650F24">
 </div>
 
 <!-- Rodapé -->
@@ -60,6 +62,6 @@
 </p>
 
 <p align="center">
-  <i>Beauty in chaos, purpose in every piece.</i>
+  <i>Destiny.</i>
 </p>
 
